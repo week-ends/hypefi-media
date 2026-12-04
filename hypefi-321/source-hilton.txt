@@ -1,0 +1,277 @@
+확인 2026-12-05. 웹 조회 도구가 반환한 공식 영문 약관·FAQ 본문 발췌. L 번호는 도구 원문 행 번호. 직접 HTTP는 403.
+Terms and Conditions for Hilton Honors Member Rewards (https://www.hilton.com/en/hilton-honors/terms/)
+citeturn2view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.hilton.com/en/hilton-honors/terms/","lineno":200}); Total lines: 628
+L162: Written requests must also include the Member's name, Hilton Honors account number, address and daytime telephone number.
+L163:   18. Current employees of Hilton Domestic Operating Company Inc., its parent, affiliates and subsidiaries and the employees or owners of Participating Hotels (collectively, "Employees") are eligible to participate in the Hilton Honors Program as set forth herein but are subject to certain exceptions of these Hilton Honors Program Terms and Conditions in accordance with the employee policy provided on the Team Members’ Hilton Honors web site.
+L164: ## Hilton Honors Benefits for all Members
+L165: View 【36†Member Benefits, Opens new tab】 and accompanying 【37†Terms & Conditions, Opens new tab】. Hilton Honors membership affords Hilton Honors Members with certain services and benefits (”Amenities”). These Amenities are offered solely at the discretion of Hilton Honors and Participating Hotels. Not all Amenities are provided by all Participating Hotels. When a resort fee is required as part of a hotel booking, check with the Participating Hotel for more information about the included Amenities.
+L166: Hilton Honors Members must be the registered, paying and staying guest to qualify for on-property Amenities. Member Amenities are not transferable to any other individual including to other Hilton Honors Members. Current Hilton Honors Amenities include:
+L167:   * Private Hilton Honors Reservation Number in the U.S. and Canada: +1 800-4HONORS, Opens new tab. Outside the U.S. and Canada, call one of our 【6†global phone numbers, Opens new tab】.
+L168: 
+L169:   * Dedicated Hilton Reservations and Customer Care offices for Member inquiries.
+L170: 
+L171:   * Email Contacts: HiltonHonors@hilton.com, Opens new tab
+L172: 
+L173: Mexico/Latin America/South America - MexicoHiltonHonors@hilton.com, Opens new tab
+L174: 
+L175: France - HiltonHonorsfr@hilton.com, Opens new tab
+L176: United Kingdom/Europe/Middle East/Africa/Nordic (English) - HiltonHonors@hilton.com, Opens new tab
+L177: 
+L178: Germany - HiltonHonorsde@hilton.com, Opens new tab
+L179: 
+L180: Italy - HiltonHonorsita@hilton.com, Opens new tab
+L181: 
+L182: Spain - HiltonHonorses@hilton.com, Opens new tab
+L183: 
+L184: Middle East and Africa - MEAHiltonHonors@hilton.com, Opens new tab
+L185: 
+L186: Asia - AsiaHiltonHonors@hilton.com, Opens new tab
+L187: 
+L188:   * 【34†Online Account Information, Opens new tab】
+L189:   * Automated Account Inquiry: Telephone 24 hours a day, seven (7) days a week. In the U.S. and Canada (toll-free): 1-800-548-8690. Outside the U.S.: +1-800-449-4155.
+L190:   * Pre-Registration and Digital Check-In: Available to all Members for whom Hilton Honors has room preference information and a valid credit card number on file. Participating Hotels may place a hold on a Member's credit card for costs of services in addition to applicable room rates. Hilton Honors has notified all credit card services that any such credit held by certain Participating Hotels in New York and not used for services rendered should be released upon the Member’s departure.
+L191: By using Digital Check-In, the Member consents to a credit hold by the Participating Hotel as part of the agreed-upon cost of service. As part of the Hilton Honors Digital Check-In program, Member consents to Hilton Honors acting as Member's agent for the limited purpose of signing the Participating Hotel's guest register on behalf of the Member.
+L192:   * Online Point redemption for Hotel Reward Stays requests. Members may access their 【34†account online, Opens new tab】 by clicking on the "Reward" tab.
+L193:   * 2nd Guest Stays Free: A guest stays free in the Member's room on qualifying Stays at Participating Hotels when there are additional charges for double occupancy. This benefit excludes Stays at any Participating Hotels when the room rate includes extra components (e.g., food & beverage, activities, parking, etc.); specialized room rates (e.g. package rates, bed & breakfast rates, etc.) or taxes that are quoted as a per person or per room charge; or at All-Inclusive Participating Hotels.
+L194:   * Late Check-Out: For all Members except Diamond Reserve Elite Tier Status, late checkout must be requested and is subject to availability.
+L195: 
+L196:   * Digital Check-Out: Many hotels within the Hilton Portfolio offer expedited Check-Out.
+L197: 
+L198:   * At Waldorf Astoria Qasr al Sharq, all Members will receive two complimentary bottles of water per Stay.
+L199:   * Qualification for all on-property Hilton Honors benefits, including complimentary standard WiFi access and MyWay benefits such as complimentary snacks and beverages, complimentary continental breakfast OR a Daily Food & Beverage Credit (varies by brand and region), and space-available upgrades , requires a confirmed reservation made through one of the following channels: Any official direct Hilton hotel brand or Hilton Honors website (for example, HiltonHonors.com, Hilton.com, Hampton.com, etc.), Hilton Reservations & Customer Care phone line (1-800-4HONORS or local Hilton reservations office), Hilton Honors or Hilton mobile application, directly at a hotel in the Hilton Portfolio, or through an IATA accredited retail travel agent professional ("Travel Agent") booking through a Hilton channel or the following Global Distribution Systems: Amadeus, Apollo/Galileo, Worldspan and SABRE.
+L200:   * On-property benefits are not awarded in the following circumstances: Reservations booked through a non-Hilton-direct booking channel or a non-designated GDS, third party website or any other channel; Rates available on "opaque" websites where the hotel brand and specific hotel are not known until the booking is made, or Third party hotel packages or travel packages not booked through one of the eligible channels; Booking ineligible stays, (as defined in the Accrual of Points section) unless hotel contract has specific benefits included.
+L201: ## Hilton Honors Elite Tier Status
+L202: 
+L203: ### Earning Elite Tier Status
+L204: 
+L205: Members qualify for Elite Tier Status based on Stays, nights, or Eligible Spend in any calendar year. Members must re-qualify for Elite Status each calendar year. Elite Tier Status collectively means, Silver Elite Status, Gold Elite Status, Diamond Elite Status, and Diamond Reserve Elite Status.
+L206: ### Moving to a Higher Elite Tier Status
+L207: 
+L208: Members earn higher Elite Tier Status when their Stays, nights or Eligible Spend within a calendar year qualify the Member for the next Elite Tier Status, as set forth below.
+L209: ### Maintaining Elite Tier Status
+L210: 
+L211: Once Members have achieved a certain Elite Tier Status, the Member may keep such Elite Tier Status for the remainder of calendar year in which the Elite Tier Status was earned and the subsequent calendar year. 【38†https://www.hilton.com/en/hilton-honors/terms/, Opens new tab】
+L212: ### Silver Elite Tier Status
+L213: Hilton Honors Silver Elite Tier Status will be awarded to Members with 4 Stays, 10 nights, or $2,500 U.S . dollars in Eligible Spend earned in a calendar year. Eligible Spend will count toward Silver Elite Tier Status qualification. Hilton Honors Points earned do not count toward Elite Tier Status qualification. 【14†https://www.hilton.com/en/hilton-honors/terms/, Opens new tab】 Silver Elite Tier Status Members will receive the following during Stays as a registered Silver Elite Member:
+L214:   * A 20% bonus on Base Points earned during a qualifying Stay.
+L215:   * Complimentary in-room and lobby standard WiFi internet access during Stays at Waldorf Astoria® Hotels & Resorts, Conrad® Hotels & Resorts, LXR Hotels & Resorts, NoMad™, Signia by Hilton, Canopy™ by Hilton, Hilton Hotels & Resorts, Curio Collection by Hilton™, Graduate Hotels, DoubleTree by Hilton™, Tapestry Collection by Hilton™, Motto by Hilton®, Embassy Suites™, Tempo by Hilton™, Hilton Garden Inn®, Hampton by Hilton™, Tru by Hilton™, Apartment Collection by Hilton™, Outset Collection by Hilton™, YOTEL, Spark by Hilton ™, LivSmart Studios by Hilton™, Homewood Suites by Hilton®, Home2 Suites by Hilton®, and Hilton Grand Vacations®.
+L216: WiFi internet access may not be complimentary in meeting spaces or at properties with a resort fee.
+L217:   * Two (2) complimentary bottles of water per Stay at Waldorf Astoria Hotels & Resorts, Conrad® Hotels & Resorts, LXR Hotels & Resorts™, NoMad™, Signia by Hilton, Hilton Hotels & Resorts, Curio Collection by Hilton™, Graduate Hotels, DoubleTree by Hilton™, Tapestry Collection by Hilton™, Embassy Suites™, Hilton Garden Inn, Apartment Collection by Hilton™, Outset Collection by Hilton™, YOTEL, and Hilton Grand Vacations™.
+L218: Bottled Water is not complimentary at Participating Hotels with a resort fee that includes bottled water.
+L219:   * 5th Night Free on Standard Room Reward Stays: For every Standard Room Reward Stay of five (5) or more nights using all Points, every 5th night is free. Members can utilize the 5th Night Free on Reward Stays benefit on an unlimited number of Stays annually. No more than four (4) free nights will be awarded per Stay. Applies only to five (5) consecutive nights within the same all Points Standard Room Reward Stay at the same property, up to twenty (20) nights, when confirmed at time of booking.
+L220: If a 5th free night is declined, reservation is cancelled, or check-out occurs before 5th night, the free night is forfeited. 5th Night Free benefit has no cash or Point value. After the 5th Night Free benefit is applied, eligible Members will not be charged any Points for the 5th night, 10th night, 15th night, and 20th night of the Stay, as applicable. All other nights of the Stay will be charged at the applicable full Standard Room Reward price.
+L221: A Standard Room is defined by each hotel and subject to availability at participating hotels within the Hilton Portfolio. Applies to Standard Room Reward Stays only, not on paid Stays or Points & Money Rewards™. Does not apply when Stay is booked as part of a Reward Stay offer, package, or promotion offered by Hilton or any of its partners.
+L222: ### Gold Elite Tier Status
+L223: 
+L224: Hilton Honors Gold Elite Tier Status will be awarded to Members with (i) 15 Stays, (ii) 25 nights or (iii) $6,000 U.S. dollars Eligible Spend during any calendar year. Eligible Spend will count toward Gold Elite Tier Status qualification.
+L225: 
+L226: Gold Elite Members will receive the following during Stays as a registered Gold Elite Member:
+L227: 
+L228:   * An 80% bonus on Base Points earned during a qualifying Stay.
+L229:   * Complimentary in-room and lobby standard WiFi internet access during Stays at Waldorf Astoria® Hotels & Resorts, Conrad® Hotels & Resorts, LXR Hotels & Resorts, NoMad™, Signia by Hilton, Canopy™ by Hilton, Hilton Hotels & Resorts, Curio Collection by Hilton™, Graduate Hotels, DoubleTree by Hilton™, Tapestry Collection by Hilton™, Motto by Hilton®, Embassy Suites™, Tempo by Hilton™, Hilton Garden Inn®, Hampton by Hilton™, Tru by Hilton™, Apartment Collection by Hilton™, Outset Collection by Hilton, YOTEL, Spark by Hilton ™, LivSmart Studios by Hilton™, Homewood Suites by Hilton®, Home2 Suites by Hilton®, and Hilton Grand Vacations®.
+L230: WiFi internet access may not be complimentary in meeting spaces or at properties with a resort fee.
+L231:   * Two (2) complimentary bottles of water per Stay at Waldorf Astoria Hotels & Resorts, Conrad® Hotels & Resorts, LXR Hotels & Resorts™, NoMad™, Signia by Hilton, Hilton Hotels & Resorts, Curio Collection by Hilton™, Graduate Hotels, DoubleTree by Hilton™, Tapestry Collection by Hilton™, Embassy Suites by Hilton™, Hilton Garden Inn, Apartment Collection by Hilton™, Outset Collection by Hilton™, YOTEL, and Hilton Grand Vacations™.
+L232: Bottled Water is not complimentary at Participating Hotels with a resort fee that includes bottled water.
+L233:   * 5th Night Free on Standard Room Reward Stays: For every Standard Room Reward Stay of five (5) or more nights using all Points, every 5th night is free. Members can utilize the 5th Night Free on Reward Stays benefit on an unlimited number of Stays annually. No more than four (4) free nights will be awarded per Stay. Applies only to five (5) consecutive nights within the same all Points Standard Room Reward Stay at the same property, up to twenty (20) nights, when confirmed at time of booking.
+L234: If a 5th free night is declined, reservation is cancelled, or check-out occurs before 5th night, the free night is forfeited. 5th Night Free benefit has no cash or Point value. After the 5th Night Free benefit is applied, eligible Members will not be charged any Points for the 5th night, 10th night, 15th night, and 20th night of the Stay, as applicable. All other nights of the Stay will be charged at the applicable full Standard Room Reward price.
+L235: A Standard Room is defined by each hotel and subject to availability at participating hotels within the Hilton Portfolio. Applies to Standard Room Reward Stays only, not on paid Stays or Points & Money Rewards™. Does not apply when Stay is booked as part of a Reward Stay offer, package, or promotion offered by Hilton or any of its partners.
+L236:   * Choose a My Way On-Property benefit. Click this 【39†link, Opens new tab】 to view the choices at each hotel brand within the Hilton Portfolio.
+L237:   * Complimentary Space-Available Upgrades: Gold Elite Tier Status Members will receive complimentary room, space-available upgrade on qualifying Stays when registered as a Gold Elite Tier Status Member: At Waldorf Astoria® Hotels & Resorts, LXR Hotels & Resorts, Conrad® Hotels & Resorts, NoMad™, Signia by Hilton, Canopy™ by Hilton, Tempo by Hilton™, Hilton Hotels & Resorts, Curio Collection by Hilton™, Graduate Hotels, DoubleTree by Hilton™, Apartment Collection by Hilton™, Outset Collection by Hilton™, YOTEL, and Tapestry Collection by Hilton™ properties, Gold Elite Tier Status Members may receive upgrades to preferred rooms, based on availability at the time of check-in.
+L238: Preferred rooms may also include those not on the Executive Floor but conferring Executive Lounge access (this excludes executive suites, villas, specialty accommodations/floors/towers, and "Club" accommodation types, such as but not limited to the Sakura Club at Conrad Washington, D.C , Club Signia at Signia by Hilton hotels, Citrus Club at the Arizona Biltmore, the Enclave and Club Category rooms at All-Inclusive resorts, unless the initial booking was also an Enclave-level accommodation), the next-best available room types, rooms with desirable views or amenities or other rooms identified as “preferred” by the hotel and may vary within each brand.
+L239: Group reservations and certain room rates are not eligible for suite accommodations and may not be eligible for complimentary upgrades. Upgrades are granted on a space-available basis for the entire Stay, as determined at the time of check-in. Upgrades will be given only for one (1) room per Member during a qualifying Stay, regardless of additional booked rooms.
+L240: The following brands do not offer complimentary upgrades: Embassy Suites™, Hilton Garden Inn®, Hampton by Hilton™, LivSmart Studios by Hilton™ Tru by Hilton™, Spark by Hilton ™, Homewood Suites by Hilton®, Home2 Suites by Hilton®, Hilton Grand Vacations®, and Motto by Hilton®. Excludes Napua Tower at Grand Wailea, Imperial Floor at Rome Cavalieri, Waldorf Astoria Maldives Ithaafushi, Conrad Maldives Rangali Island, and Hilton Maldives Amingiri Resort & Spa, and certain Partner Accommodations.
+L241:   * Executive Lounge Access Policy: The following policy will apply to all hotels with Executive Lounge Floors.
+L242: If a Gold Member, you and one additional guest will be granted complimentary access to the Executive Floor Lounge only if you receive a room upgrade to the Executive Floor or an upgrade to a room type that confers the Executive Floor Lounge access benefits (excluding executive suites, villas, specialty accommodations / floors / towers, and "Club" accommodation types, such as but not limited to the Sakura Club at Conrad Washington, DC, Club Signia at Signia by Hilton hotels, Citrus Club at the Arizona Biltmore, the Enclave and Club Category rooms at All-Inclusive resorts, unless the initial booking was also an Enclave-level accommodation), at hotels with Executive Lounges.
+L243: Members with complimentary access to an Executive Lounge that provides complimentary breakfast seven days a week are not eligible for the daily Food & Beverage Credit.
+L244: ### Diamond Elite Tier Status
+L245: 
+L246: Hilton Honors Diamond Elite Tier Status will be awarded to Members with (i) 25 Stays, (ii) 50 nights or (iii) $11,500 U.S. dollars Eligible Spend during any calendar year. Eligible Spend will count toward Diamond Elite Tier Status qualification.
+--------------------------------------------------------------------------------
+About Hilton Honors - FAQ and Details on the Program (https://www.hilton.com/en/hilton-honors/support-faq/)
+citeturn2view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.hilton.com/en/hilton-honors/support-faq/","lineno":210}); Total lines: 831
+L160: Base Point credit will be earned for all eligible folio charges incurred on Earning Rooms. Hilton Honors Bonus Point credit or total folio charges, including Elite tier bonuses and quarterly promotions, will apply to the total Base Point credit earned or folio charges incurred for Earning Rooms.
+L161: Hilton Honors Bonus Point credit, including Points earned with partners and other promotional bonuses, will be awarded on one room only (except for the 【31†Elite tier, Opens new tab】 bonuses and quarterly promotions mentioned above). You will earn only one stay credit (including credit toward Hilton Honors Elite tier qualification) and only one mileage credit.
+L162: To request credit for missing rooms, please complete our 【21†missing stay form, Opens new tab】.
+L163: ### Will I earn Hilton Honors Points for standard room rewards, premium room rewards, or Points & Money reward stays?
+L164: 
+L165: The money spent on the room rate portion of Points & Money Rewards will be considered an eligible folio charge for which Points will be issued. Determining all other incidental charges that count towards earning Hilton Honors Points varies by brand and type of charge. Please see the 【32†Hilton Honors Terms and Conditions, Opens new tab】 for details.
+L166: ### What are the differences between Base Points and Bonus Points?
+L167: 
+L168: There are two kinds of Hilton Honors Points: Hilton Honors Base Points and Hilton Honors Bonus Points. You can use any combination of Base Points and Bonus Points to get free hotel stays and other rewards.
+L169: 
+L170: Hilton Honors Base Points
+L171: You can earn Hilton Honors Base Points when you stay at 【30†our hotels and resorts, Opens new tab】. As of January 1, 2026, Hilton Honors status can no longer be achieved through Base Points but rather achieved through eligible spend at Hilton. Any progress towards status from Base Points earned in 2025 will be used to determine their status at the beginning of 2026, but not after.
+L172: Members will still earn Base Points at the brand specific rate and can continue to use points for redemptions on nights, experiences, etc. Please see the 【32†Hilton Honors Terms and Conditions, Opens new tab】 for details.
+L173: Hilton Honors Bonus Points
+L174: There are many ways to earn Hilton Honors Bonus Points at 【30†our hotels, Opens new tab】 and with 【30†our partners, Opens new tab】 around the world. Use one of our 【3†Hilton Honors credit cards, Opens new tab】 and you can earn Bonus Points for purchases, big and small. Or earn Bonus Points for renting a car or shopping online. Or simply register for any of 【33†our promotions, Opens new tab†www.hiltonhonors.com】 to earn even more Bonus Points when staying at our properties.
+L175: Hilton Honors Bonus Points do not count toward tier qualification. 【30†Learn more about Points, Opens new tab】.
+L176: ### What is the Point Expiration Policy?
+L177: 
+L178: Members must keep their Hilton Honors account active in order to keep their Hilton Honors Points. Under the new policy, if your account is inactive for 24 consecutive months, your total Point balance will expire.
+L179: Keep your Hilton Honors account active to avoid your Points expiring: simply stay at any hotel in the Hilton Portfolio, earn Points with a Hilton Honors credit card, earn or redeem Points with any Hilton Honors partner, buy Points or donate Points, or register for a 【33†Hilton Honors promotion, Opens new tab†www.hiltonhonors.com】.
+L180: ### What is Points Pooling?
+L181: 
+L182: Points Pooling will allow Hilton Honors Members to combine their Points with family and friends to book a stay. With this perk, a Member (and up to 10 others) will now be able to combine their Points. For example, if a group of friends are taking a trip together and individually don’t have enough Points to cover their entire stay, they will now be able to combine their Points, free of charge, into one account to unlock new redemption opportunities.
+L183: ### Is there a fee to participate in the Points Pooling program?
+L184: 
+L185: No, there is no fee to participate in Points Pooling.
+L186: 
+L187: ### How many people can contribute to Points Pooling?
+L188: 
+L189: A total of 11 Hilton Honors Members can pool their Points together. One Member initiates the pooling and up to 10 other Members can contribute.
+L190: 
+L191: ### Do I need to create a new "pooled" account?
+L192: 
+L193: No. Members can use their existing account.
+L194: ### How many Points Pools can I be in?
+L195: 
+L196: There is no limit on the number of pools a Member can be in at a given time.
+L197: 
+L198: ### Can you use Pooled Points for just room rates or can it be used for non-room rewards including shopping and experiences?
+L199: 
+L200: Yes, once Points are pooled, they can be used for any room or non-room reward product, including the experiences available on the Hilton Honors Experiences platform, Hilton Honors Shopping Mall and any other non-room reward products.
+L201: ### Can you combine Pooled Points with money?
+L202: 
+L203: Once Points are pooled they can be used for any room reward product, including a Points & Money Rewards™ reward reservation.
+L204: 
+L205: ### What is the minimum/maximum number of Points that can be pooled?
+L206: 
+L207: A Member can transfer a minimum of 1,000 Points and a maximum of 500,000 Points into a pool in a calendar year. A Member can receive up to 2 million Points in a calendar year.
+L208: ### Are there particular qualifications you must meet to be able to pool Points?
+L209: 
+L210: To use Points Pooling, you must be an active Member, be in the program for 30 days, and have a minimum Points balance of 1,000 Points.
+L211: 
+L212: ### When will the Points be shown in the other Member’s account and be ready for use?
+L213: 
+L214: The transferred or pooled Points will be available for use at the time of transfer, but please allow up to 24 hours for pooled Points to show up when you log in to your account.
+L215: ### Where and how do I Points Pool once I have a group of Members that want to combine Points?
+L216: 
+L217: All Points Pooling activities will be transacted online via HiltonHonors.com.
+L218: 
+L219: ### What’s the difference between Points Pooling and Points Transfer?
+L220: 
+L221: Points Transfer is a 1:1 transaction, while Points Pooling allows for combining Hilton Honors Points with up to 10 other people (11 including yourself).
+L222: ### After I send Points to a friend for Pooling, what happens if he/she cancels the trip? How can I get my Points back?
+L223: 
+L224: If your friend has to cancel his/her trip, he/she can simply transfer the Points back to your account for free.
+L225: 
+L226: ## Reward Stays
+L227: ### Do I need to be a Hilton Honors Member to find out about hotel rates?
+L228: 
+L229: No. You can still research hotels and rates without enrolling. However, as a Hilton Honors Member, you may be eligible for special rates which are visible only when you are signed-in to the website. Making a reservation is also easier as a Hilton Honors Member since your profile information can be automatically entered into forms.
+L230: ### How can I book a Hotel Reward Stay?
+L231: 
+L232: You can redeem Hilton Honors Points 【34†online, Opens new tab】, on the Hilton Honors App, or by calling +1 800-4HONORS, Opens new tab or one of our 【35†global phone numbers, Opens new tab】.
+L233: 
+L234: Begin your search for participating hotels and corresponding reward categories now, or view instructions on how to 【29†redeem Points, Opens new tab】 for a hotel reward.
+L235: ### How do I cancel or change a reservation online?
+L236: 
+L237: You can cancel or modify an existing reservation made online using your confirmation number and either the credit card used for confirmation or your last name. 【28†Find your existing reservation now, Opens new tab】.
+L238: 
+L239: Should you need assistance with a reservation that cannot be modified online, please call +1 800-4HONORS, Opens new tab or one of our 【35†global phone numbers, Opens new tab】.
+L240: ### How quickly can I earn a Hotel Reward stay?
+L241: 
+L242: Enjoy reward stays by using nearly any combination of Points and money, starting with as few as 5,000 Points per night and in increments of 1,000 Points.
+L243: ### I don’t have enough Points to book a Reward room. What can I do?
+L244: 
+L245: Not having enough Points shouldn’t keep you from seeing the world. That’s why Hilton Honors Members can use a combination of Hilton Honors Points and money to book a standard or premium room. You can also purchase Points at any time so you have enough Points to redeem for a reward room.
+L246: ### What are Points & Money Rewards™?
+L247: 
+L248: With Points & Money Rewards™, you can book standard rooms using a combination of Hilton Honors Points and money. This means you can book reward stays faster — without waiting to accumulate more Points. So your next getaway is closer than ever. Availability and the number of Points required for Points & Money Rewards™ varies by hotel and stay dates at the time of booking. 【30†Learn more, Opens new tab】 about using Points for hotel rewards
+L249: ### What are Premium Room Rewards?
+L250: 
+L251: With Premium Room Rewards, you can stay in the best rooms and suites available using Hilton Honors Points. You can book premium rooms and suites at any of our hotels or resorts worldwide, with no blackout dates. As long as they are available at the time of booking, even our most luxurious, oceanfront, penthouse suites can be yours. The number of Points required to redeem Premium Room Rewards varies by room, hotel, booking and stay date.
+L252: 【30†Learn more, Opens new tab】 about using Points for hotel rewards.
+L253: ### I am a Gold, Diamond, or Diamond Reserve Hilton Honors Member. Will I still get upgraded?
+L254: 
+L255: You will be upgraded subject to availability per the Hilton Honors Terms and Conditions, including paid and reward stays.
+L256: ### What is the 5th night free Elite benefit on Reward Stays?
+L257: 
+L258: Silver, Gold, Diamond, and Diamond Reserve Elite Members will get every 5th night free when booking a Standard Room Reward Stay of 5 nights or more using all Points (up to four free nights on a stay of 20 consecutive nights).
+L259: As a reminder, this Elite benefit applies to Standard Room Rewards for free nights and must be booked via HiltonHonors.com, the Hilton Honors App, or our Hilton Reservations & Customer Care team available from chat or one of our 【35†global phone numbers, Opens new tab】.
+L260: ### What do I have to do to receive the 5th Night Free Elite Benefit on Reward Stays?
+L261: 
+L262: 5th Night Free is a benefit for our Silver, Gold, Diamond, and Diamond Reserve Elite Members. Please make sure you are logged into your Hilton Honors account to automatically receive the benefit on qualifying stays.
+L263: ### If I need to Cancel or Modify my Reward stay, will the 5th night still be free?
+L264: 
+L265: If you cancel your Reward Stay, the free night will also be canceled as it only applies to Standard Room Rewards of 5 consecutive nights or more. If you adjust the Reward Stay to be shorter than 5 nights, then the free 5th night will also be canceled and the entire Reward Stay will be repriced without the free night.
+L266: ### Does the 5th Night Free benefit work in conjunction with other promotions or offers?
+L267: 
+L268: The 5th Night Free benefit applies only to Standard Room Rewards, and does not apply when a stay is booked as part of any other offer, package or promotion offered by Hilton or its partners.
+L269: 
+L270: ## Earning & Maintaining Status
+L271: ### How do I reach Hilton Honors Elite status?
+L272: Your tier status is determined by eligible stay and spend activity from completed stays. The more frequently you stay at hotels within the Hilton Portfolio, the more generous your Hilton Honors benefits become.
+L273: When you reach 【36†Silver, Gold, Diamond, or Diamond Reserve, Opens new tab】 status, you receive the added recognition and rewards of Elite status — including extra Hilton Honors Bonus Points for every qualifying stay, special on-property benefits and recognition, and exclusive reward opportunities.
+L274: ### How do I maintain Elite status?
+L275: 
+L276: Once you have reached a certain Elite tier, you may keep your status for the calendar year in which the Elite tier was earned and the subsequent calendar year. To make it easier to keep your Elite tier status, reward stays count toward Elite tier qualification.
+L277: Documentation and requests for tier qualification (as defined in the Accrual of Points section in the 【32†Hilton Honors Terms & Conditions, Opens new tab】 must be received at Hilton Reservations and Customer Care within six months from the date of activity. If you are a new Member, credit will be accepted for any stay occurring within 30 days prior to enrollment in the program.
+L278: 
+L279: See how close you are to reaching the next tier by signing into your Hilton Honors 【29†account, Opens new tab】.
+L280: ### What are the 2026 tier qualifications?
+L281: 
+L282: 2026 status requirements are:
+L283: 
+L284: Silver: 10 nights, 4 stays, or $2,500 USD
+L285: 
+L286: Gold: 25 nights, 15 stays, or $6,000 USD
+L287: 
+L288: Diamond: 50 nights, 25 stays, or $11,500 USD
+L289: 
+L290: Lifetime Diamond: 10 years of Diamond status AND 1,000 nights or $200,000 USD
+L291: 
+L292: Diamond Reserve: 80 nights AND $18,000 USD or 40 stays AND $18,000 USD
+L293: ### Do rollover nights count toward the status qualification in 2026?
+L294: 
+L295: Yes, qualifying nights in excess of those required to qualify for Elite status level in the 2025 calendar year will count toward earning status in 2026.
+L296: 
+L297: Rollover nights will no longer be valid for status qualification beginning 2026. Rollover nights accumulated in 2025 will count towards status in 2026, but no additional nights earned in excess of tier threshold in 2026 will rollover into 2027 requalification.
+L298: Members may not be able to view rollover nights in the Hilton Honors app, but Members can still find this information under the Status section of their account dashboard on the Hilton Honors website.
+L299: ### How will year-end cross-over stays be treated for status qualification, Milestone Bonus, and gifting status night count?
+L300: 
+L301: Per existing rules, nights for stays that cut across years (December into January) will apply to the status year of the check-out date.
+L302: 
+L303: ## Hilton Honors American Express Card Benefits
+L304: ### Can Free Night Rewards be used on any day of the week?
+L305: 
+L306: Yes, unexpired and new Free Night Rewards can now be used on any night of the week (not just on the weekends). This applies to U.S. Hilton Honors American Express Credit Cards only.
+L307: 
+L308: ### Are there any blackout dates when Free Night Rewards cannot be used?
+L309: 
+L310: There are no blackout dates for booking a Free Night Reward.
+L311: ### How do I redeem my Free Night Reward?
+L312: 
+L313: Free Night Rewards are issued in the form of a redeemable code and sent in an email from Hilton Honors to the email address listed on your Hilton Honors account. To redeem, call 1-800-446-6677 and mention the code provided by Hilton Honors. Free Night Rewards redemptions are subject to Hilton Honors Terms and Conditions; see 【32†Hilton Honors Terms and Conditions, Opens new tab】.
+L314: ### When will I receive my Free Night Reward?
+L315: 
+L316: You will receive an email with the redeemable code within 8-12 weeks after you have met the purchase requirement for your Hilton Honors American Express Card.
+L317: 
+L318: ### Do Bonus Points count towards Elite tier qualification?
+L319: 
+L320: No, Bonus Points earned through eligible purchases on your Hilton Honors American Express card do not count toward Elite tier qualification or Lifetime Diamond Status.
+L321: ### When do Bonus Points from my Hilton Honors American Express Card post to my Honors Account?
+L322: 
+L323: Hilton Honors Bonus Points you earn with your Card will be posted to your Hilton Honors account up to 12 weeks after the end of your billing period.
+L324: 
+L325: ### Are these changes applicable for all Hilton Honors American Express Credit Cards?
+L326: 
+L327: These changes are applicable for all U.S. Hilton Honors American Express Credit Cards.
+L328: 
+L329: ## Elite Status Benefits
+L330: ### What is the Elite Status Gifting benefit?
+L331: 
+L332: Once reaching 60 nights in 2026, a Member will be able to gift Gold status. Once a Member reaches 100 nights in 2026, the Member will be able to gift Diamond status to a friend or family Member.
+L333: 
+L334: ### Do rollover nights count toward gifting status achievement?
+L335: 
+L336: No – only nights earned in the 2026 calendar year count toward gifting status achievement.
+L337: ### How many gifts of Gold or Diamond status can I earn and provide within one calendar year?
+L338: 
+L339: A Member can only earn one gift of Gold and one gift of Diamond within one calendar year. A Member can gift Gold status to one Member, and gift Diamond status to another Member.
+L340: 
+L341: Example: Once you reach 60 nights in 2026, then you can gift Gold status to one other Member.
+L342: Example: Once you reach 100+ nights in 2026, then you can gift Diamond status to the same Member that received the gift of Gold, or the Member can gift Diamond status to another Member.
+L343: ### For one stay, how many rooms will count toward achieving eligible nights to unlock the ability to gift Elite status?
+L344: 
+L345: Earning nights toward gifting status will follow the same rules as earning nights toward Elite tier status — i.e. a Member will only receive credit for the nights stayed for one room, not multiple rooms booked for the same duration by the same Hilton Honors Member.
