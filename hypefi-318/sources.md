@@ -50,4 +50,4 @@ CC0: https://creativecommons.org/publicdomain/zero/1.0/
 state/tmp-bridge는 origin/main fetch 후 분기 이력으로 fast-forward가 불가해 일반 merge pull 완료. 원본은 첫 탐색 단계에서 확보되어 클론의 파일은 사용하지 않았다.
 
 2026-12-05 새 방향에 맞춰 11장 CTA 교체.
-CTA SHA-256 a52a2347e237be5f29d3b08dec0d81829067282ad780306b182539efc460aa83
+CTA SHA-256 8817e96685f1aad125e5916511e8f2d6d40da012250afcb3de785806b79a313d

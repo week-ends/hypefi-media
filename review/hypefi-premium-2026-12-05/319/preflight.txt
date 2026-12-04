@@ -9,10 +9,11 @@
   [PASS] 6 광고 고지 줄: 1줄 첫 줄 '광고·제휴 없음'
   [PASS] 3a 이미지 번호 연속: 폴더 바로 아래 ['01.jpg', '02.jpg', '03.jpg', '04.jpg', '05.jpg', '06.jpg', '07.jpg', '08.jpg', '09.jpg', '10.jpg', '11.jpg']
   [PASS] 3b 이미지 장수: 11장 (기준 11~11장)
-  [PASS] 3c 이미지 규격: 전체 11장 1080x1350 JPEG, 최대 470785B (기준 8388608B 이하)
+  [PASS] 3c 이미지 규격: 전체 11장 1080x1350 JPEG, 최대 463395B (기준 8388608B 이하)
   [PASS] 4a alt.json 항목 수: 11개, 이미지 11장
   [PASS] 4b alt 비어 있는 항목: 없음
   [PASS] 4c alt 길이: 최대 251자 (기준 1000자 이하)
-  요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/319-아시아나마일리지연말점검: PASS 13, FAIL 0, WARN 0, INFO 0
+  [PASS] 9 안전 영역: 11장 글자 상자 전체 x=96~984, y=135~1215 안 / SHA-256 일치
+  요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/319-아시아나마일리지연말점검: PASS 14, FAIL 0, WARN 0, INFO 0
 
 PASS 내용10장+CTA1장 / 원본사진 SHA-256 10개 고유 / 최신 CTA 일치 / 글자 경계 검사

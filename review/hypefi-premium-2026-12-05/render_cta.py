@@ -38,8 +38,8 @@ def main():
             body = body.replace('background:#141414;', "background:linear-gradient(rgba(10,11,10,.76),rgba(10,11,10,.86)),url('seoul-night.jpg') center/cover;")
         path.write_text(body)
         if key == 'hypefi':
-            from build_hypefi_premium_dec05 import cta
-            cta()
+            from safe_area import render_hypefi_cta
+            render_hypefi_cta()
             print(key, 'OK (Pillow)', flush=True)
             continue
         result = capture(path, OUT / f'{key}.png')

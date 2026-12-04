@@ -27,7 +27,7 @@ https://www.marriott.com/ko/loyalty/terms/default.mi
 메리어트 포인트로 5박을 예약할 때는 예약을 나누기 전에 적용 조건을 확인하세요.
 12월 겨울 연박을 위한 상시 제도 안내이며 12월 한정 할인이나 현금 숙박 할인율을 주장하지 않습니다.
 공식 조건은 카드에 함께 적었습니다.
-공식 확인 2026-12-05T00:25:39+09:00
+공식 확인 2026-12-05T00:24:33+09:00
 사진은 과거 자료이며 현재 객실·좌석 재고를 뜻하지 않습니다.
 사진 1~10: Wikimedia Commons, 자르기·어두운 막·문구 추가.
 1: BBB2021, CC BY-SA 4.0
@@ -83,7 +83,7 @@ http://www.kogl.or.kr/info/licenseType1.do
 초안 상태: 클로드 검수 전
 
 메리어트 포인트 5박 예약 조건
-공식 확인 시각 2026-12-05T00:25:39+09:00
+공식 확인 시각 2026-12-05T00:24:33+09:00
 12월 겨울 연박을 위한 상시 제도 안내이며 12월 한정 할인이나 현금 숙박 할인율을 주장하지 않습니다.
 인스타그램 게시·예약·대기열 등록 없음.
 
@@ -242,7 +242,7 @@ CC BY-SA 사진을 변형한 각 카드는 원본과 같은 라이선스로 제�
 11장 서울관광아카이브(서울관광재단), 공공누리 제1유형, 2024.12.11 광화문광장 야경.
 https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg
 http://www.kogl.or.kr/info/licenseType1.do
-CTA SHA-256 a52a2347e237be5f29d3b08dec0d81829067282ad780306b182539efc460aa83
+CTA SHA-256 8817e96685f1aad125e5916511e8f2d6d40da012250afcb3de785806b79a313d
 
 프리플라이트
 
@@ -256,8 +256,9 @@ CTA SHA-256 a52a2347e237be5f29d3b08dec0d81829067282ad780306b182539efc460aa83
   [PASS] 6 광고 고지 줄: 1줄 첫 줄 '광고·제휴 없음'
   [PASS] 3a 이미지 번호 연속: 폴더 바로 아래 ['01.jpg', '02.jpg', '03.jpg', '04.jpg', '05.jpg', '06.jpg', '07.jpg', '08.jpg', '09.jpg', '10.jpg', '11.jpg']
   [PASS] 3b 이미지 장수: 11장 (기준 11~11장)
-  [PASS] 3c 이미지 규격: 전체 11장 1080x1350 JPEG, 최대 603321B (기준 8388608B 이하)
+  [PASS] 3c 이미지 규격: 전체 11장 1080x1350 JPEG, 최대 593223B (기준 8388608B 이하)
   [PASS] 4a alt.json 항목 수: 11개, 이미지 11장
   [PASS] 4b alt 비어 있는 항목: 없음
   [PASS] 4c alt 길이: 최대 199자 (기준 1000자 이하)
-  요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/320-메리어트포인트5박: PASS 13, FAIL 0, WARN 0, INFO 0
+  [PASS] 9 안전 영역: 11장 글자 상자 전체 x=96~984, y=135~1215 안 / SHA-256 일치
+  요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/320-메리어트포인트5박: PASS 14, FAIL 0, WARN 0, INFO 0

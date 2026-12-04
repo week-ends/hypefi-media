@@ -81,17 +81,11 @@ def background(path):
     return ImageOps.fit(Image.open(path).convert('RGB'), (1080,1350), method=Image.Resampling.LANCZOS, centering=(.5,.35))
 
 def cta():
-    im=background(R/'render/cta/seoul-night.jpg').convert('RGBA')
-    im=Image.alpha_composite(im, Image.new('RGBA',im.size,(10,11,10,205))).convert('RGB')
-    d=ImageDraw.Draw(im)
-    for text,size,y in [('@hypefi_seoul',30,112),('프리미엄 경험을',66,335),('합리적으로',66,425),('프리미엄 경험을 합리적으로 이용하는 방법을 정리합니다.',30,575),('팔로우하고 다음 이용 팁을 확인하세요.',33,830),('다시 볼 정보는 저장해 두세요.',33,890),('FOLLOW / SAVE',24,1210)]:
-        f=font(size); assert f.getlength(text)<=888,(text,f.getlength(text))
-        d.text((96,y),text,font=f,fill='#F5F3EE',anchor='lt')
-    d.line((96,178,984,178),fill='#C8A55A',width=2)
-    d.line((96,775,984,775),fill='#C8A55A',width=4)
-    im.save(R/'render/cta/hypefi.jpg',quality=95,subsampling=0)
+    from safe_area import render_hypefi_cta
+    return render_hypefi_cta()
 
 def build(n):
+    NOW = '2026-12-05T00:22:15+09:00' if n == 319 else '2026-12-05T00:24:33+09:00'
     a=DATA[n];p=R/'render/posts'/a['folder'];m=json.loads((p/'photos/manifest.json').read_text())
     assert len(m)==10 and len({x['sha256'] for x in m})==10
     alts=[];layouts=[]
@@ -101,9 +95,9 @@ def build(n):
         im=Image.alpha_composite(im,g.resize(im.size)).convert('RGB');d=ImageDraw.Draw(im);boxes=[]
         body=[wrap(s,font(32)) for s in lines];heads=head.split('|')
         height=42+len(heads)*85+25+sum(len(x)*43+13 for x in body)
-        y=1140-height;assert y>=460,(n,i,y)
+        y=1065-height;assert y>=380,(n,i,y)
         def put(t,f,color,y,x=108):
-            b=d.textbbox((x,y),t,font=f,anchor='lt');assert b[2]<=976 and b[3]<=1320,(n,i,t,b)
+            b=d.textbbox((x,y),t,font=f,anchor='lt');assert 96<=b[0] and b[2]<=984 and 135<=b[1] and b[3]<=1215,(n,i,t,b)
             d.text((x,y),t,font=f,fill=color,anchor='lt');boxes.append([t,b])
         put(lead,font(22),'#7EE2AC',y);y+=42
         for t in heads:put(t,font(64,True),'#F7F5EF',y);y+=85
@@ -111,19 +105,23 @@ def build(n):
         for block in body:
             for t in block:put(t,font(32),'#DFDCD5',y);y+=43
             y+=13
-        put(f'출처 {a["short"]} {source}',font(18),'#B9B6B0',1167)
+        put(f'출처 {a["short"]} {source}',font(18),'#B9B6B0',1095)
         condition = {319:'2026.12.05 확인 · 사진은 과거 항공기 자료',320:'예약 1개 · 포인트로 스탠다드 연속 5박 · 2026.12.05 확인',321:'실버 이상 · 전액 포인트 · 동일 스탠다드 연속 5박 · 2026.12.05 확인'}[n]
-        put(condition,font(18),'#B9B6B0',1194)
+        put(condition,font(18),'#B9B6B0',1120)
         credit=f'사진 {photo["author"]} / {photo["license"]} / 자르기·문구 추가'
-        for j,t in enumerate(wrap(credit,font(16))):put(t,font(16),'#B9B6B0',1221+j*20)
-        put('@hypefi_seoul',font(20),'#B9B6B0',1280)
-        d.text((972,1280),f'{i:02d} / 11',font=font(20),fill='#B9B6B0',anchor='rt')
+        for j,t in enumerate(wrap(credit,font(16))):put(t,font(16),'#B9B6B0',1145+j*20)
+        put('@hypefi_seoul',font(20),'#B9B6B0',150)
+        page=f'{i:02d} / 11'
+        d.text((972,150),page,font=font(20),fill='#B9B6B0',anchor='rt')
+        boxes.append([page,d.textbbox((972,150),page,font=font(20),anchor='rt')])
         im.save(p/f'{i:02d}.jpg',quality=95,subsampling=0)
         alts.append(f'{i}/11, 과거 자료 사진 {photo["title"]} 위에 {head.replace("|"," ")}라는 제목. '+ ' '.join(lines)+' 정보 기준일 2026년 12월 5일.')
-        layouts.append(dict(card=i,boxes=boxes))
+        layouts.append(dict(card=i,boxes=boxes,sha256=hashlib.sha256((p/f'{i:02d}.jpg').read_bytes()).hexdigest()))
     shutil.copy2(R/'render/cta/hypefi.jpg',p/'11.jpg');alts.append(CTA_ALT)
+    layouts.extend(json.loads((R/'render/cta/hypefi-layout.json').read_text()))
     (p/'alt.json').write_text(json.dumps(alts,ensure_ascii=False,indent=2))
     (p/'cards.json').write_text(json.dumps(a,ensure_ascii=False,indent=2))
+    layouts.append(json.loads((R/'render/cta/hypefi-layout.json').read_text()))
     (p/'evidence/layout.json').write_text(json.dumps(layouts,ensure_ascii=False,indent=2))
     caption=a['intro']+'\n'+a['note']+'\n공식 조건은 카드에 함께 적었습니다.\n공식 확인 '+NOW+'\n사진은 과거 자료이며 현재 객실·좌석 재고를 뜻하지 않습니다.\n'
     caption+='사진 1~10: Wikimedia Commons, 자르기·어두운 막·문구 추가.\n'
