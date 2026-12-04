@@ -17,3 +17,10 @@
   요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/321-힐튼포인트5박: PASS 14, FAIL 0, WARN 0, INFO 0
 
 PASS 내용10장+CTA1장 / 원본사진 SHA-256 10개 고유 / 최신 CTA 일치 / 글자 경계 검사
+
+원격 검증 2026-12-05T00:30:57+09:00
+미디어 이미지 커밋 daef339b0307e419a18a1b2fce522462166a0097
+PASS 공개 이미지 11개 모두 HTTP 200.
+PASS 공개 이미지 11개 모두 로컬 SHA-256 일치.
+PASS 내용 사진 10장 고유 원본 해시.
+PASS 11장 전체 글자 안전 영역 및 이미지 해시 대조.

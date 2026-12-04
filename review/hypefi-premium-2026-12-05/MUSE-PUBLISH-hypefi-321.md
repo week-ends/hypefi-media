@@ -262,3 +262,10 @@ CTA SHA-256 8817e96685f1aad125e5916511e8f2d6d40da012250afcb3de785806b79a313d
   [PASS] 4c alt 길이: 최대 207자 (기준 1000자 이하)
   [PASS] 9 안전 영역: 11장 글자 상자 전체 x=96~984, y=135~1215 안 / SHA-256 일치
   요약 /Users/iljoo.moon/dev/personal/agent-inbox/render/posts/321-힐튼포인트5박: PASS 14, FAIL 0, WARN 0, INFO 0
+
+원격 검증 2026-12-05T00:30:57+09:00
+미디어 이미지 커밋 daef339b0307e419a18a1b2fce522462166a0097
+PASS 공개 이미지 11개 모두 HTTP 200.
+PASS 공개 이미지 11개 모두 로컬 SHA-256 일치.
+PASS 내용 사진 10장 고유 원본 해시.
+PASS 11장 전체 글자 안전 영역 및 이미지 해시 대조.

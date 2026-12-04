@@ -1,0 +1,112 @@
+[
+  {
+    "post": 320,
+    "slide": 1,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/01.jpg",
+    "local_sha256": "2dc18e3b4b926bca787c52a472f430a906bde5c9bdd2e37c41438131971b6560",
+    "checked": "2026-12-05T00:30:55+09:00",
+    "status": 200,
+    "remote_sha256": "2dc18e3b4b926bca787c52a472f430a906bde5c9bdd2e37c41438131971b6560",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 2,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/02.jpg",
+    "local_sha256": "46de087e275c92b7b4c285c5ace49cbd1704900b2957dd51dc509cf92db14273",
+    "checked": "2026-12-05T00:30:55+09:00",
+    "status": 200,
+    "remote_sha256": "46de087e275c92b7b4c285c5ace49cbd1704900b2957dd51dc509cf92db14273",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 3,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/03.jpg",
+    "local_sha256": "81c580b1a6c4b9afbd0fddd88f2070f4c12f0c8c6db29ccffdc0edc44952f653",
+    "checked": "2026-12-05T00:30:55+09:00",
+    "status": 200,
+    "remote_sha256": "81c580b1a6c4b9afbd0fddd88f2070f4c12f0c8c6db29ccffdc0edc44952f653",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 4,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/04.jpg",
+    "local_sha256": "90a76e39d9db35f5013f95170b35a060fd4eff56807a9bf0f6d0306bd70093e3",
+    "checked": "2026-12-05T00:30:55+09:00",
+    "status": 200,
+    "remote_sha256": "90a76e39d9db35f5013f95170b35a060fd4eff56807a9bf0f6d0306bd70093e3",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 5,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/05.jpg",
+    "local_sha256": "fd4ef13b5b39bdd59c0dfaef85d659071bb09e27334f7eecf7af40866f792dce",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "fd4ef13b5b39bdd59c0dfaef85d659071bb09e27334f7eecf7af40866f792dce",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 6,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/06.jpg",
+    "local_sha256": "a2ffdbd762acf4cbca5684e58fd7089c26b15345d25278c9f8fc59e0e54187b2",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "a2ffdbd762acf4cbca5684e58fd7089c26b15345d25278c9f8fc59e0e54187b2",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 7,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/07.jpg",
+    "local_sha256": "7d8ccc1a18443c976e99ad9d5f60403764ae40ec4ed8351f5142fbe18cb6bf92",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "7d8ccc1a18443c976e99ad9d5f60403764ae40ec4ed8351f5142fbe18cb6bf92",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 8,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/08.jpg",
+    "local_sha256": "0f4513721fd5c33853864dc28b391685bbd4983a93f060309b0c7c0bbe5a6034",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "0f4513721fd5c33853864dc28b391685bbd4983a93f060309b0c7c0bbe5a6034",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 9,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/09.jpg",
+    "local_sha256": "beb875f499de41e44c6ae5de6276c19f3d7c2c198f6a3f84c8f6fd4ba07c2dd6",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "beb875f499de41e44c6ae5de6276c19f3d7c2c198f6a3f84c8f6fd4ba07c2dd6",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 10,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/10.jpg",
+    "local_sha256": "2cbdf0c579500f35c847a059a23f51f16376be530ce14c1029f5f9cee6b75142",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "2cbdf0c579500f35c847a059a23f51f16376be530ce14c1029f5f9cee6b75142",
+    "match": true
+  },
+  {
+    "post": 320,
+    "slide": 11,
+    "url": "https://week-ends.github.io/hypefi-media/hypefi-320/11.jpg",
+    "local_sha256": "8817e96685f1aad125e5916511e8f2d6d40da012250afcb3de785806b79a313d",
+    "checked": "2026-12-05T00:30:56+09:00",
+    "status": 200,
+    "remote_sha256": "8817e96685f1aad125e5916511e8f2d6d40da012250afcb3de785806b79a313d",
+    "match": true
+  }
+]
